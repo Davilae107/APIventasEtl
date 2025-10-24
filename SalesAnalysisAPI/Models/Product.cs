@@ -10,6 +10,6 @@ namespace SalesAnalysisAPI.Models
         public decimal Precio_Base { get; set; }
         public string Unidad_Medida { get; set; } = string.Empty;
         public int Stock_Disponible { get; set; }
-        public int Estado { get; set; }
+        public bool Estado { get; set; }
     }
 }

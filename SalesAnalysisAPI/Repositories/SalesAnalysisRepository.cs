@@ -82,7 +82,7 @@ namespace SalesAnalysisAPI.Repositories
                                      Subcategoria, Precio_Base, Unidad_Medida, 
                                      Stock_Disponible, Estado 
                               FROM Products 
-                              WHERE Estado = 1";
+                              WHERE Estado = 1 OR Estado = 'true'";
 
                 using var command = new SqlCommand(query, connection);
                 using var reader = await command.ExecuteReaderAsync();
@@ -112,7 +112,7 @@ namespace SalesAnalysisAPI.Repositories
                         Precio_Base = reader.IsDBNull(precioIdx) ? 0 : reader.GetDecimal(precioIdx),
                         Unidad_Medida = reader.IsDBNull(unidadIdx) ? string.Empty : reader.GetString(unidadIdx),
                         Stock_Disponible = reader.IsDBNull(stockIdx) ? 0 : reader.GetInt32(stockIdx),
-                        Estado = reader.IsDBNull(estadoIdx) ? 0 : reader.GetInt32(estadoIdx)
+                        Estado = reader.IsDBNull(estadoIdx) ? false : reader.GetBoolean(estadoIdx)
                     });
                 }
 
