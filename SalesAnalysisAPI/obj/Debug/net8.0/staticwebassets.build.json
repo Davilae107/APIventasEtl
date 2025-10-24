@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "pohYP385xnPnea0qPWhfNhLW0SOHBH9a9oPQgpS33TU=",
+  "Source": "SalesAnalysisAPI",
+  "BasePath": "_content/SalesAnalysisAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
